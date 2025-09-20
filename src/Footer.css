@@ -1,0 +1,21 @@
+.footer {
+  padding: 1rem;
+  background: #40414f;
+  border-top: 1px solid #555;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.footer a {
+  color: #10a37f;
+  text-decoration: none;
+  font-weight: 500;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media(max-width:500px){
+  .footer { font-size: 0.8rem; }
+}
